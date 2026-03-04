@@ -1,0 +1,14 @@
+#include <windows.h>
+
+// Define an icon resource with ID 101.
+// Make sure that "my_icon.ico" exists in the project root (or adjust the path accordingly).
+101 ICON "my_icon.ico"
+
+// Define a string table with two entries:
+// 102: the applet name
+// 103: the applet description
+STRINGTABLE 
+BEGIN
+    102 "Rust CPL Applet"
+    103 "This is a sample Control Panel applet implemented in Rust."
+END
